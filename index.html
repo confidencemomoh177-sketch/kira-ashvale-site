@@ -478,7 +478,7 @@ const BOOKS = [
     couple: "Junie & Beck", hue: 14, line: "Burned under the longest night.",
     blurb: "He laughed when their lantern lit, and she set the Crown on fire. Now the scarred warden sworn never to take a mate is hiding frost-rot under his collar, and her warm hands are the only thing holding it back.",
     tropes: ["Second-chance mate", "Snowed in", "Scarred hero"],
-    price: "", play: "https://play.google.com/store/books/details?id=5aU6EgAAQBAJ", audio: AUDIO_PAGE, free: "", cover: "cover-unclaimed.jpg"
+    price: "", play: "https://play.google.com/store/books/details?id=5aU6EgAAQBAJ", audio: "https://play.google.com/store/audiobooks/details?id=AQAAAEAmexc7IM", free: "", cover: "cover-unclaimed.jpg"
   },
   {
     num: "Novella 2.5", season: "Christmas Eve, Year 2", title: "Unlit", status: "live",
@@ -492,21 +492,21 @@ const BOOKS = [
     couple: "Pippa & Wade", hue: 46, line: "She said no first.",
     blurb: "She rejected the scowling hermit with a smile, but the lantern won't go dark. Then a dry winter comes to the burned ridge, and his is the only door left open.",
     tropes: ["She rejects him", "Grumpy / sunshine", "Lone wolf"],
-    price: "", play: "https://play.google.com/store/books/details?id=RaY6EgAAQBAJ", audio: AUDIO_PAGE, free: "", cover: "cover-unburned.jpg"
+    price: "", play: "https://play.google.com/store/books/details?id=RaY6EgAAQBAJ", audio: "https://play.google.com/store/audiobooks/details/Kira_Ashvale_Unburned?id=AQAAAEAme1c7YM", free: "", cover: "cover-unburned.jpg"
   },
   {
     num: "Book 4", season: "Winter, Year 4", title: "Unspoken", status: "live",
     couple: "Viv & Anders", hue: 262, line: "He released her for her name.",
     blurb: "The valley's judge rejected her for her father's name. Then the dark lantern lit again, and the old law says they must keep watch by one fire, every night, alone.",
     tropes: ["Enemies to lovers", "Forced proximity", "Forbidden"],
-    price: "", play: "https://play.google.com/store/books/details?id=g7M6EgAAQBAJ", audio: AUDIO_PAGE, free: "", cover: "cover-unspoken.jpg"
+    price: "", play: "https://play.google.com/store/books/details?id=g7M6EgAAQBAJ", audio: "https://play.google.com/store/audiobooks/details?id=AQAAAEAmO2t7XM", free: "", cover: "cover-unspoken.jpg"
   },
   {
     num: "Book 5", season: "The Thaw, Year 4", title: "Unforgiven", status: "live",
     couple: "Tillie & Preston", hue: 352, line: "She waited 137 years to forgive a Thornwood.",
     blurb: "Frozen under the lake since 1889, she wakes in the arms of the man who once threw his own mate away. Her old lantern lights above him. The series finale.",
     tropes: ["Out of time", "Redemption", "Series finale"],
-    price: "", play: "https://play.google.com/store/books/details?id=vbM6EgAAQBAJ", audio: AUDIO_PAGE, free: "", cover: "cover-unforgiven.jpg"
+    price: "", play: "https://play.google.com/store/books/details?id=vbM6EgAAQBAJ", audio: "https://play.google.com/store/audiobooks/details/Kira_Ashvale_Unforgiven?id=AQAAAEAmezo7DM", free: "", cover: "cover-unforgiven.jpg"
   }
 ];
 
@@ -616,7 +616,7 @@ function renderHero() {
   const b = BOOKS[0];
   document.getElementById("hero-cta").innerHTML = [
     link(b.play, "Start with Book 1", "btn-primary"),
-    link(AUDIO_PAGE, "Listen to the series", "btn-ghost"),
+    link(BOOKS[0].audio, "Listen to Book 1", "btn-ghost"),
     `<a class="btn btn-ghost" href="#books">See all five books</a>`
   ].join("");
   document.getElementById("hero-note").textContent = "No cheating · HEA guaranteed · For adult readers · On Google Play";
